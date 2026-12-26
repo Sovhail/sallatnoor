@@ -1,6 +1,6 @@
 # Salat Noor (صلاة نور)
 
-> Salat Noor is a free Android app that shows the Ministry of Habous times for your town, plays the Adhan, and reminds you of morning and evening adkar. Languages: Arabic, English, French. Android 8.0 or later. No ads, no account, no tracking.
+> Salat Noor is a free Android app that shows the Ministry of Habous times for your town, plays the Adhan, points you to the qibla, and keeps your daily adkar close. Languages: Arabic, English, French. Android 8.0 or later. No ads, no account, no tracking.
 
 - Google Play: https://play.google.com/store/apps/details?id=app.miqrava
 - Package: app.miqrava
@@ -13,6 +13,8 @@
 - **Which time zone does Morocco use?** Morocco returned to GMT on 20 September 2026. From version 1.1 the app shows GMT even on phones whose time zone data has not been updated.
 - **Does the app work offline?** Yes. The app keeps each month’s timetable once downloaded, and calculates times on the phone when it has none. The Adhan recordings are included.
 - **Which towns are included?** The 190 cities and towns in the Ministry of Habous timetable. Anywhere else, use your location or enter latitude and longitude.
+- **Which adkar are in the app?** Five lists: morning (25), evening (23), after prayer (14), before sleep (14) and everyday duas (15). The texts are in Arabic with vowel marks and their sources, following Hisn al-Muslim, and each has a counter.
+- **How do I find the qibla?** Open the Qibla tab, hold the phone flat and away from metal, and turn until it says you are facing the qibla. This needs a phone with a compass sensor. Without one, the app shows the direction in degrees.
 
 ## Prayer times by city (2027 timetables, GMT)
 
