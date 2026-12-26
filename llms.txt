@@ -1,0 +1,29 @@
+# Salat Noor (صلاة نور)
+
+> Salat Noor is a free Android app that shows the Ministry of Habous times for your town, plays the Adhan, and reminds you of morning and evening adkar. Languages: Arabic, English, French. Android 8.0 or later. No ads, no account, no tracking.
+
+- Google Play: https://play.google.com/store/apps/details?id=app.miqrava
+- Package: app.miqrava
+- Developer: ONE STUDIO MAX
+
+## Facts
+
+- **How are the prayer times calculated?** In Morocco the app downloads the Ministry of Habous timetable each month and shows your town’s times as published. When the timetable is unavailable, it calculates them with 19° for Fajr and 17° for Isha, and adds 5 minutes to Dhuhr and 5 minutes to Maghrib. Outside Morocco it uses the Muslim World League method.
+- **How accurate are the times?** Official times are shown unchanged. We compared the calculation used without internet with the timetable published by Morocco’s Ministry of Habous and Islamic Affairs for October, November and December 2026 in six cities. No prayer differed by more than two minutes. Salat Noor is independent of the ministry, and your local mosque has the final word.
+- **Which time zone does Morocco use?** Morocco returned to GMT on 20 September 2026. From version 1.1 the app shows GMT even on phones whose time zone data has not been updated.
+- **Does the app work offline?** Yes. The app keeps each month’s timetable once downloaded, and calculates times on the phone when it has none. The Adhan recordings are included.
+- **Which towns are included?** The 190 cities and towns in the Ministry of Habous timetable. Anywhere else, use your location or enter latitude and longitude.
+
+## Prayer times by city (2027 timetables, GMT)
+
+- [Casablanca](https://sovhail.github.io/sallatnoor/en/prayer-times/casablanca/): today's times, monthly tables and qibla direction
+- [Rabat](https://sovhail.github.io/sallatnoor/en/prayer-times/rabat/): today's times, monthly tables and qibla direction
+- [Marrakech](https://sovhail.github.io/sallatnoor/en/prayer-times/marrakech/): today's times, monthly tables and qibla direction
+- [Tangier](https://sovhail.github.io/sallatnoor/en/prayer-times/tangier/): today's times, monthly tables and qibla direction
+- [Fes](https://sovhail.github.io/sallatnoor/en/prayer-times/fes/): today's times, monthly tables and qibla direction
+- [Agadir](https://sovhail.github.io/sallatnoor/en/prayer-times/agadir/): today's times, monthly tables and qibla direction
+
+## Other pages
+
+- [Arabic](https://sovhail.github.io/sallatnoor/), [English](https://sovhail.github.io/sallatnoor/en/), [French](https://sovhail.github.io/sallatnoor/fr/)
+- [Privacy policy](https://sovhail.github.io/sallatnoor/privacy-policy/)
