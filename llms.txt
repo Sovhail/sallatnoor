@@ -1,6 +1,6 @@
 # Salat Noor (صلاة نور)
 
-> Salat Noor is a free Android app that shows the Ministry of Habous times for your town, plays the Adhan, points you to the qibla, and keeps your daily adkar close. Languages: Arabic, English, French. Android 8.0 or later. No ads, no account, no tracking.
+> NOOR shows the Ministry of Habous timetable for Morocco when available, and calculates times worldwide with settings you choose. Search global cities offline and read Quran and Adhkar on your device. Languages: Arabic, English, French. Android 8.0 or later. No ads, no account, no tracking.
 
 - Google Play: https://play.google.com/store/apps/details?id=app.miqrava
 - Package: app.miqrava
@@ -8,13 +8,13 @@
 
 ## Facts
 
-- **How are the prayer times calculated?** In Morocco the app downloads the Ministry of Habous timetable each month and shows your town’s times as published. When the timetable is unavailable, it calculates them with 19° for Fajr and 17° for Isha, and adds 5 minutes to Dhuhr and 5 minutes to Maghrib. Outside Morocco it uses the Muslim World League method.
-- **How accurate are the times?** Official times are shown unchanged. We compared the calculation used without internet with the timetable published by Morocco’s Ministry of Habous and Islamic Affairs for October, November and December 2026 in six cities. No prayer differed by more than two minutes. Salat Noor is independent of the ministry, and your local mosque has the final word.
-- **Which time zone does Morocco use?** Morocco returned to GMT on 20 September 2026. From version 1.1 the app shows GMT even on phones whose time zone data has not been updated.
-- **Does the app work offline?** Yes. The app keeps each month’s timetable once downloaded, and calculates times on the phone when it has none. The Adhan recordings are included.
-- **Which towns are included?** The 190 cities and towns in the Ministry of Habous timetable. Anywhere else, use your location or enter latitude and longitude.
-- **Which adkar are in the app?** Five lists: morning (25), evening (23), after prayer (14), before sleep (14) and everyday duas (15). The texts are in Arabic with vowel marks and their sources, following Hisn al-Muslim, and each has a counter.
-- **How do I find the qibla?** Open the Qibla tab, hold the phone flat and away from metal, and turn until it says you are facing the qibla. This needs a phone with a compass sensor. Without one, the app shows the direction in degrees.
+- **How are prayer times provided?** In Morocco the app displays the public Ministry of Habous timetable when available and labels local calculations as estimates when it is not. Elsewhere, choose a calculation method, time zone, Asr rule, and adjustments.
+- **Which locations can I choose?** Offline search includes more than 34,000 cities and capitals across 244 country and territory codes. You can also use your location or enter coordinates. Catalogue coordinates are city centres, not mosque locations.
+- **Does the Quran work offline?** Yes. The bundled Uthmani text, Arabic search, bookmarks, and reading position work locally. No translation, tafsir, or recitation audio is included.
+- **Which Adhkar are included?** Five Arabic lists contain 91 texts in total: morning, evening, after prayer, before sleep, and daily duas. Each entry retains its source note.
+- **How does the app use my data?** Optional location is used on your device. Preferences and progress stay in private app storage. Public timetable downloads contact habous.gov.ma; the server receives ordinary connection data.
+- **Can I export my data?** Yes. Android’s file picker lets you choose where to save a backup. The document provider you choose may sync it under its own service.
+- **Which languages are translated?** The interface is translated into Arabic, English, and French. Device-language mode follows Android and uses English when a translation is unavailable.
 
 ## Prayer times by city (2027 timetables, GMT)
 
